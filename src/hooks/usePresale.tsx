@@ -25,7 +25,7 @@ import {
   ROUND_PRICES
 } from "../constants";
 import { toast } from "react-toastify";
-import { SystemProgram, PublicKey, Connection } from "@solana/web3.js";
+import { SystemProgram, Connection } from "@solana/web3.js";
 import { utf8 } from "@project-serum/anchor/dist/cjs/utils/bytes";
 import { ASSOCIATED_PROGRAM_ID } from "@project-serum/anchor/dist/cjs/utils/token";
 import {config} from "../config";
